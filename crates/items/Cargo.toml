@@ -1,0 +1,8 @@
+[package]
+name = "items"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+common = { path = "../common" }
+snake = { path = "../snake" }

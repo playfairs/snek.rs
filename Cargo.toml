@@ -1,0 +1,19 @@
+[workspace]
+default-members = ["crates/app"]
+members = [
+  "crates/app",
+  "crates/common",
+  "crates/engine",
+  "crates/game",
+  "crates/snake",
+  "crates/items",
+  "crates/powerups",
+  "crates/audio",
+  "crates/ui",
+  "xtask",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"

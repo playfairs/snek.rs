@@ -1,0 +1,13 @@
+[package]
+name = "snek"
+default-run = "snek"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+common = { path = "../common" }
+engine = { path = "../engine" }
+game = { path = "../game" }
+macroquad = "0.4"
+snake = { path = "../snake" }
+ui = { path = "../ui" }

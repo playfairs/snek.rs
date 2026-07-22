@@ -1,0 +1,11 @@
+[package]
+name = "game"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+common = { path = "../common" }
+items = { path = "../items" }
+powerups = { path = "../powerups" }
+snake = { path = "../snake" }
+rand = "0.9"
